@@ -1,0 +1,476 @@
+/* =========================
+   ESTILOS GENERALES
+   Portfolio 2º DAM
+   ========================= */
+
+:root {
+    --verde: #2d6a4f;
+    --verde-claro: #e9f5ee;
+    --oscuro: #202124;
+    --gris: #666;
+    --fondo: #f5f6f7;
+    --blanco: #ffffff;
+    --borde: #dddddd;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--oscuro);
+    background: var(--blanco);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* =========================
+   CABECERA
+   ========================= */
+
+header {
+    background-color: var(--blanco);
+    border-bottom: 1px solid var(--borde);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    min-height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--verde);
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: #444;
+    font-size: 0.95rem;
+}
+
+.menu a:hover {
+    color: var(--verde);
+}
+
+/* =========================
+   INICIO
+   ========================= */
+
+.inicio {
+    background-color: var(--fondo);
+    padding: 80px 0;
+}
+
+.inicio-contenido {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.texto-verde {
+    color: var(--verde);
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin: 0 0 20px;
+}
+
+h1 span {
+    color: var(--verde);
+}
+
+.descripcion {
+    max-width: 650px;
+    color: var(--gris);
+    font-size: 1.1rem;
+}
+
+.botones,
+.contacto-enlaces {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 1px solid var(--verde);
+    border-radius: 6px;
+    color: var(--verde);
+    background-color: var(--blanco);
+    transition: 0.2s;
+}
+
+.boton:hover {
+    background-color: var(--verde-claro);
+}
+
+.boton-principal {
+    color: var(--blanco);
+    background-color: var(--verde);
+}
+
+.boton-principal:hover {
+    color: var(--blanco);
+    background-color: #24563f;
+}
+
+.foto-contenedor {
+    display: flex;
+    justify-content: center;
+}
+
+.foto-contenedor img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid var(--blanco);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   SECCIONES
+   ========================= */
+
+.seccion {
+    padding: 70px 0;
+}
+
+.fondo-gris {
+    background-color: var(--fondo);
+}
+
+h2 {
+    font-size: 2.2rem;
+    margin: 0 0 35px;
+}
+
+.subtitulo {
+    color: var(--gris);
+    margin-top: -20px;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   SOBRE MÍ
+   ========================= */
+
+.sobre-mi-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.sobre-mi-grid p {
+    color: var(--gris);
+}
+
+.datos {
+    border-top: 1px solid var(--borde);
+}
+
+.dato {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--borde);
+}
+
+.dato strong {
+    color: var(--oscuro);
+}
+
+.dato span {
+    color: var(--gris);
+    text-align: right;
+}
+
+/* =========================
+   PROYECTOS
+   ========================= */
+
+.proyectos-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.tarjeta.proyecto {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    overflow: hidden;
+}
+
+.proyecto img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 27 / 14;
+    object-fit: cover;
+}
+
+.proyecto-texto {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 25px;
+}
+
+.proyecto-texto p {
+    color: var(--gris);
+    margin: 0 0 12px;
+}
+
+.proyecto-texto .tecnologias strong {
+    color: var(--oscuro);
+}
+
+/* Los botones quedan a la misma altura en las dos tarjetas */
+.proyecto .botones {
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+.proyecto .boton:focus-visible {
+    outline: 3px solid var(--oscuro);
+    outline-offset: 2px;
+}
+
+/* =========================
+   HABILIDADES
+   ========================= */
+
+.habilidades-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.tarjeta {
+    background-color: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.tarjeta h3 {
+    margin-top: 0;
+    color: var(--verde);
+}
+
+.tarjeta ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.tarjeta li {
+    margin-bottom: 7px;
+}
+
+/* =========================
+   FORMACIÓN
+   ========================= */
+
+.formacion-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.formacion {
+    padding: 25px;
+    border: 1px solid var(--borde);
+    border-left: 4px solid var(--verde);
+    border-radius: 6px;
+    background-color: var(--blanco);
+}
+
+.formacion h3 {
+    margin: 8px 0;
+}
+
+.formacion p {
+    color: var(--gris);
+    margin: 5px 0;
+}
+
+.fecha {
+    color: var(--verde);
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+/* =========================
+   CONTACTO
+   ========================= */
+
+.contacto {
+    background-color: var(--oscuro);
+    color: var(--blanco);
+    padding: 70px 0;
+}
+
+.contacto h2 {
+    margin-bottom: 10px;
+}
+
+.contacto p {
+    color: #cccccc;
+}
+
+.contacto .boton {
+    background-color: transparent;
+    color: var(--blanco);
+    border-color: var(--blanco);
+}
+
+.contacto .boton:hover {
+    background-color: #333;
+}
+
+.contacto .boton-principal {
+    background-color: var(--verde);
+    border-color: var(--verde);
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+
+footer {
+    background-color: #171819;
+    color: #bbbbbb;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
+
+.footer-contenido {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+footer a:hover {
+    color: var(--blanco);
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 800px) {
+    .proyectos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu {
+        gap: 12px;
+    }
+
+    .inicio-contenido,
+    .sobre-mi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .inicio {
+        padding: 60px 0;
+    }
+
+    .foto-contenedor {
+        order: -1;
+    }
+
+    .habilidades-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    h1 {
+        font-size: 2.8rem;
+    }
+}
+
+@media (max-width: 550px) {
+    .menu {
+        display: none;
+    }
+
+    .inicio-contenido {
+        gap: 35px;
+    }
+
+    .habilidades-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .foto-contenedor img {
+        width: 200px;
+        height: 200px;
+    }
+
+    h1 {
+        font-size: 2.4rem;
+    }
+
+    .dato {
+        flex-direction: column;
+        gap: 2px;
+    }
+
+    .dato span {
+        text-align: left;
+    }
+
+    .footer-contenido {
+        flex-direction: column;
+    }
+}
+
+
+/* Clases utilizadas por portfolio.js */
+header.sombra {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.menu a.activo {
+    color: var(--verde);
+    font-weight: bold;
+}

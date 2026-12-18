@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio personal de Joel López, estudiante de 2º DAM.">
+    <title>Joel López | Portfolio</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+    <header>
+        <div class="contenedor">
+            <nav>
+                <a href="#inicio" class="logo">Joel López</a>
+
+                <div class="menu">
+
+                    <a href="#sobre-mi">Sobre mí</a>
+                    <a href="#habilidades">Habilidades</a>
+                    <a href="#formacion">Formación</a>
+                    <a href="#proyectos">Proyectos</a>
+                    <a href="#contacto">Contacto</a>
+                    
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Presentación -->
+        <section id="inicio" class="inicio">
+            <div class="contenedor inicio-contenido">
+                <div class="presentacion">
+                    <p class="texto-verde">ESTUDIANTE DE 2º DAM</p>
+
+                    <h1>Hola, soy <span>Joel López</span></h1>
+
+                    <p class="descripcion">
+                        Estudiante de Desarrollo de Aplicaciones Multiplataforma
+                        interesado en el desarrollo web, Java, bases de datos y
+                        nuevas tecnologías.
+                    </p>
+
+                    <div class="botones">
+                        <a href="#sobre-mi" class="boton boton-principal">
+                            Conocerme
+                        </a>
+                        <a href="mailto:joel.lopez1@insbaixcamp.cat" class="boton">
+                            Contactar
+                        </a>
+                    </div>
+                </div>
+
+                <div class="foto-contenedor">
+                    <img src="imagenes/Perfil.png" alt="Foto de Joel López">
+                </div>
+            </div>
+        </section>
+
+        <!-- Seccion sobre mi -->
+        <section id="sobre-mi" class="seccion">
+            <div class="contenedor">
+                <h2>Sobre mí</h2>
+
+                <div class="sobre-mi-grid">
+                    <div>
+                        <p>
+                            Soy estudiante de segundo curso del Grado Superior
+                            de Desarrollo de Aplicaciones Multiplataforma.
+                        </p>
+
+                        <p>
+                            Durante el ciclo estoy aprendiendo a desarrollar
+                            aplicaciones, trabajar con bases de datos,
+                            programar en diferentes lenguajes y crear páginas
+                            web adaptadas a diferentes dispositivos.
+                        </p>
+                    </div>
+
+                    <div class="datos">
+                        <div class="dato">
+                            <strong>Lugar de Nacimiento</strong>
+                            <span>Reus, Tarragona</span>
+                        </div>
+
+                        <div class="dato">
+                            <strong>Estudios</strong>
+                            <span>2º de DAM</span>
+                        </div>
+
+                        <div class="dato">
+                            <strong>Idiomas</strong>
+                            <span>Catalán y castellano Nativos · Inglés básico</span>
+                        </div>
+
+                        <div class="dato">
+                            <strong>Intereses</strong>
+                            <span>Programación, web, IA y automatización</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyectos -->
+        <section id="proyectos" class="seccion">
+            <div class="contenedor">
+                <h2>Proyectos</h2>
+                <p class="subtitulo">
+                    Aplicaciones que he desarrollado durante el ciclo de DAM.
+                </p>
+
+                <div class="proyectos-grid">
+                    <article class="tarjeta proyecto">
+                        <img src="imagenes/gravedad-cero.webp"
+                             alt="Partida de Gravedad Cero: un astronauta con mochila propulsora vuela entre asteroides"
+                             width="1080" height="560" loading="lazy">
+
+                        <div class="proyecto-texto">
+                            <h3>Gravedad Cero</h3>
+                            <p>
+                                Juego de disparos multijugador en 3D, sin suelo
+                                ni gravedad. Se juega en el navegador, en
+                                ordenador o móvil, con hasta 12 jugadores por
+                                sala, 5 modos y 6 mapas. Hecho con ayuda de
+                                agentes de IA.
+                            </p>
+                            <p class="tecnologias">
+                                <strong>Tecnologías:</strong>
+                                JavaScript, three.js, WebRTC y Supabase
+                            </p>
+                            <div class="botones">
+                                <a href="https://gravedad-cero.vercel.app"
+                                   target="_blank"
+                                   rel="noopener"
+                                   class="boton boton-principal">
+                                    Jugar a Gravedad Cero
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta proyecto">
+                        <img src="imagenes/lista-compra.webp"
+                             alt="Dos móviles con la misma lista de la compra sincronizada"
+                             width="720" height="374" loading="lazy">
+
+                        <div class="proyecto-texto">
+                            <h3>Lista de la compra compartida</h3>
+                            <p>
+                                Aplicación Android para crear listas de la
+                                compra y compartirlas con un código. Los
+                                cambios aparecen al momento en todos los
+                                móviles y cada producto se clasifica solo en su
+                                categoría.
+                            </p>
+                            <p class="tecnologias">
+                                <strong>Tecnologías:</strong>
+                                Kotlin, Jetpack Compose y Firebase
+                            </p>
+                            <div class="botones">
+                                <a href="https://github.com/Joel-lopez2/lista-compra-compartida/releases/latest"
+                                   target="_blank"
+                                   rel="noopener"
+                                   class="boton boton-principal">
+                                    Descargar la app
+                                </a>
+                                <a href="https://github.com/Joel-lopez2/lista-compra-compartida"
+                                   target="_blank"
+                                   rel="noopener"
+                                   class="boton">
+                                    Ver el código
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Habilidades -->
+        <section id="habilidades" class="seccion fondo-gris">
+            <div class="contenedor">
+                <h2>Habilidades</h2>
+                <p class="subtitulo">
+                    Tecnologías y conocimientos que estoy trabajando durante
+                    el ciclo de DAM.
+                </p>
+
+                <div class="habilidades-grid">
+                    <article class="tarjeta">
+                        <h3>Programación</h3>
+                        <ul>
+                            <li>Java</li>
+                            <li>JavaScript</li>
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                        </ul>
+                    </article>
+
+                    <article class="tarjeta">
+                        <h3>Bases de datos</h3>
+                        <ul>
+                            <li>SQL</li>
+                            <li>Oracle</li>
+                            <li>Consultas SQL</li>
+                            <li>Triggers</li>
+                        </ul>
+                    </article>
+
+                    <article class="tarjeta">
+                        <h3>Sistemas y herramientas</h3>
+                        <ul>
+                            <li>Linux</li>
+                            <li>Git / GitHub</li>
+                            <li>WordPress</li>
+                            <li>Trabajo en equipo</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formación -->
+        <section id="formacion" class="seccion">
+            <div class="contenedor">
+                <h2>Formación</h2>
+
+                <div class="formacion-lista">
+                    <article class="formacion">
+                        <span class="fecha">ACTUALMENTE</span>
+                        <h3>Grado Superior de Desarrollo de Aplicaciones Multiplataforma</h3>
+                        <p>Institut Baix Camp</p>
+                        <p>
+                            Formación en programación, bases de datos,
+                            desarrollo web, sistemas y aplicaciones
+                            multiplataforma.
+                        </p>
+                    </article>
+
+                    <article class="formacion">
+                        <span class="fecha">FORMACIÓN ANTERIOR</span>
+                        <h3>Grado Medio de Sistemas Microinformáticos y Redes</h3>
+                        <p>Institut Baix Camp</p>
+                        <p>
+                            Sistemas operativos, redes, hardware y soporte
+                            informático.
+                        </p>
+                    </article>
+
+                    <article class="formacion">
+                        <span class="fecha">2025</span>
+                        <h3>Formación complementaria</h3>
+                        <p>OpenWebinars</p>
+                        <p>
+                            Cursos relacionados con ciberseguridad, SSH y
+                            fundamentos de redes TCP/IP.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="contacto">
+            <div class="contenedor">
+                <h2>Contacto</h2>
+                <p>
+                    Si quieres contactar conmigo, puedes hacerlo por correo o
+                    visitar mis perfiles profesionales.
+                </p>
+
+                <div class="contacto-enlaces">
+                    <a href="mailto:joel.lopez1@insbaixcamp.cat" class="boton boton-principal">
+                        joel.lopez1@insbaixcamp.cat
+                    </a>
+
+                    <a href="https://github.com/Joel-lopez2"
+                       target="_blank"
+                       rel="noopener"
+                       class="boton">
+                        GitHub
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/joel-lopez-gutierrez/"
+                       target="_blank"
+                       rel="noopener"
+                       class="boton">
+                        LinkedIn
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="contenedor footer-contenido">
+            <span>© 2026 Joel López</span>
+            <a href="#inicio">Volver arriba ↑</a>
+        </div>
+    </footer>
+
+    <script src="portfolio.js"></script>
+</body>
+</html>
